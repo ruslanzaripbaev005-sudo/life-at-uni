@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life at Uni | BMU</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #002147, #003366);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #ffd700;
+            color: #002147;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        nav {
+            background: #002147;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        nav a:hover {
+            background: #003366;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            color: #002147;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+        .video-container iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+        footer {
+            background: #002147;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        ul {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Life at Uni</h1>
+    <p>British Management University in Tashkent</p>
+    <a href="https://www.youtube.com/@LifeatUni-bmuu" target="_blank" class="btn">
+        Visit Our YouTube Channel
+    </a>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#videos">Videos</a>
+    <a href="#theme">Theme</a>
+    <a href="#motivation">Motivation</a>
+    <a href="#development">Development</a>
+    <a href="#future">Future Plans</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>
+        "Life at Uni" is a student-led YouTube project created for the IT course at the British Management University in Tashkent. The channel presents authentic experiences of student life, offering guidance and inspiration for prospective and current students.
+    </p>
+</section>
+
+<section id="about">
+    <h2>Meet Our Team</h2>
+    <div class="team">
+        <div class="card"><h3>Lenara</h3><p><strong>Project Manager</strong><br>ID: 060056</p></div>
+        <div class="card"><h3>Muhammad</h3><p><strong>Video Creator</strong><br>ID: u060542</p></div>
+        <div class="card"><h3>Samandar</h3><p><strong>Content Manager</strong><br>ID: u060253</p></div>
+        <div class="card"><h3>Ruslan</h3><p><strong>Video Editor</strong><br>ID: u060026</p></div>
+        <div class="card"><h3>Nodira</h3><p><strong>Copywriter</strong><br>ID: u060514</p></div>
+        <div class="card"><h3>Lola</h3><p><strong>Graphic Designer</strong><br>ID: 060156</p></div>
+    </div>
+</section>
+
+<section id="videos">
+    <h2>YouTube Videos</h2>
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=LifeatUni-bmuu"
+                frameborder="0" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="theme">
+    <h2>Theme & Focus</h2>
+    <p>The project focuses on showcasing student lifestyle and academic motivation at BMU.</p>
+</section>
+
+<section id="motivation">
+    <h2>Motivation</h2>
+    <p>The channel was created to help students understand university life and feel more confident in their academic journey.</p>
+</section>
+
+<section id="development">
+    <h2>Development Process</h2>
+    <ul>
+        <li>Brainstorming and idea generation</li>
+        <li>Role assignment within the team</li>
+        <li>Filming and editing videos</li>
+        <li>Publishing content on YouTube</li>
+        <li>Website development</li>
+    </ul>
+</section>
+
+<section id="future">
+    <h2>Future Plans</h2>
+    <ul>
+        <li>More campus tours</li>
+        <li>Student interviews</li>
+        <li>Study tips and academic guides</li>
+        <li>Expansion to social media platforms</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>YouTube: <a href="https://www.youtube.com/@LifeatUni-bmuu" target="_blank">Life at Uni</a></p>
+    <p>British Management University in Tashkent</p>
+    <p>Course: Information Technology (IT)</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Life at Uni | BMU</p>
+</footer>
+
+</body>
+</html>
